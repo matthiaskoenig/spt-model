@@ -19,8 +19,15 @@ the liver.</p>
         <p>If the hepatic concentration of the toxic substance T reaches a critical threshold necrosis is
 initiated. The necrosis is smooth and irreversible and stops the rates of the cell.</p>
         <p>
-          <strong>version:</strong> 0.10.0</p>
+          <strong>version:</strong> 0.10.1</p>
           <h2>Changelog</h2>
+          <p>
+            <strong>version 0.10.1</strong>
+          </p>
+          <ul>
+            <li>the models are licensed under MIT and their documentation under CC BY 4.0
+(before CC BY-SA 4.0)</li>
+          </ul>
           <p>
             <strong>version 0.10.0</strong>
           </p>
@@ -114,21 +121,11 @@ lobulus, the factors of the patterns 1-4 change by 1.1% to 4.5%</li>
           <p>The content of this model has been carefully created in a manual research effort.</p>
           <h2>Terms of use</h2>
           <p>Copyright © 2026 <a href="https://livermetabolism.com" title="Matthias König" target="_blank">Matthias König</a>.</p>
-          <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
-            <img alt="Creative Commons License" style="border-width:0" src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png"/>
-          </a>
-          <br/>This work is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-<p>Redistribution and use of any part of this model, with or without modification, are permitted provided
-that the following conditions are met:</p>
-          <ul>
-            <li>Redistributions of this SBML file must retain the above copyright notice, this list of conditions and the following disclaimer.</li>
-            <li>Redistributions in a different form must reproduce the above copyright notice, this list of conditions
-and the following disclaimer in the documentation and/or other materials provided
-with the distribution.</li>
-          </ul>
+          <p>This work is licensed under the <a rel="license" href="https://opensource.org/license/mit">MIT License</a>, its documentation under the <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.</p>
           <p>This model is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
-implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></body>
-        </notes>
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p>
+        </body>
+      </notes>
     <annotation>
       <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:vCard4="http://www.w3.org/2006/vcard/ns#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
         <rdf:Description rdf:about="#meta_spt_liver_cell">
@@ -145,10 +142,10 @@ implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</p></bo
             </rdf:Bag>
           </dcterms:creator>
           <dcterms:created rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-08T14:50:09Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-08T17:23:33Z</dcterms:W3CDTF>
           </dcterms:created>
           <dcterms:modified rdf:parseType="Resource">
-            <dcterms:W3CDTF>2026-12-08T14:50:09Z</dcterms:W3CDTF>
+            <dcterms:W3CDTF>2026-12-08T17:23:33Z</dcterms:W3CDTF>
           </dcterms:modified>
         </rdf:Description>
       </rdf:RDF>

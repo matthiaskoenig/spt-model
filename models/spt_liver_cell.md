@@ -8,9 +8,13 @@ The model consists of of a single liver compartment with single metabolic conver
 
 If the hepatic concentration of the toxic substance T reaches a critical threshold necrosis is initiated. The necrosis is smooth and irreversible and stops the rates of the cell.
 
-version: 0.10.0
+version: 0.10.1
 
 Changelog
+
+version 0.10.1
+
+the models are licensed under MIT and their documentation under CC BY 4.0 (before CC BY-SA 4.0)
 
 version 0.10.0
 
@@ -70,13 +74,7 @@ Terms of use
 
 Copyright © 2026 Matthias König.
 
-This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
-
-Redistribution and use of any part of this model, with or without modification, are permitted provided that the following conditions are met:
-
-Redistributions of this SBML file must retain the above copyright notice, this list of conditions and the following disclaimer.
-
-Redistributions in a different form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+This work is licensed under the MIT License, its documentation under the Creative Commons Attribution 4.0 International License.
 
 This model is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
